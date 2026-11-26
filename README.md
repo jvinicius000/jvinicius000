@@ -1,8 +1,7 @@
-<img align="right" src="https://jvinicius.com.br/illustration.png" width="300"/>
 
 ### Olá, sou Jhonatan 👋
 
-Sou um jovem empreendedor de 22 anos, fundador da empresa **JVinicius Soluções**, estabelecida em 2021. Atualmente, estou no quarto ano do curso de Engenharia da Computação e em breve irei divulgar alguns projetos de código aberto.
+Sou um jovem empreendedor de 24 anos, fundador da empresa **THENIGHT SOLUCOES TECNOLOGICAS E COMERCIO ELETRONICO LTDA**, estabelecida em 2021. Atualmente, estou no quarto ano do curso de Engenharia da Computação e em breve irei divulgar alguns projetos de código aberto.
 <h3 align="left">Fale comigo:</h3>
 <p align="left">
 <a href="https://www.instagram.com/jvinicius000/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />  </a>
